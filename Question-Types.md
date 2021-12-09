@@ -5,6 +5,22 @@ Involves finding an MD5 hash with certain criteria like mining [bitcoin](https:/
 1. [year2015/day04](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day04.ts)
 1. [year2016/day05](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day05.ts)
 
+## Cartesian Product
+
+Problems involving a [cartesian product](https://en.wikipedia.org/wiki/Cartesian_product) like the iteration of strings.
+
+1. [year2017/day04](https://github.com/N8Brooks/deno_aoc/blob/main/year2017/day04.ts)
+
+## Directional
+
+Similar to interpreter, but involves carrying out directions creating a path.
+
+1. [year2015/day03](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day03.ts)
+1. [year2016/day01](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day01.ts)
+2. [year2016/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day02.ts)
+1. [year2020/day12](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day12.ts)
+1. [year2021/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day02.ts)
+
 ## Cellular Automata
 
 Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) where a matrix based problem is updated for `n` steps.
@@ -22,7 +38,6 @@ Based on a connected area like a [flood fill](https://en.wikipedia.org/wiki/Floo
 Execute steps based on a series of instructions. Similar to an [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)).
 
 1. [year2020/day08](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
-1. [year2021/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day02.ts)
 
 ## Evaluate Expression
 
