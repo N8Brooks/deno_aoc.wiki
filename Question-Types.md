@@ -11,11 +11,18 @@ Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_au
 
 1. [year2020/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day11.ts)
 
+## Flood Fill
+
+Based on a connected area like a [flood fill](https://en.wikipedia.org/wiki/Flood_fill) style problem.
+
+1. [year2021/day09](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day09.ts)
+
 ## Interpreter
 
 Execute steps based on a series of instructions. Similar to an [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)).
 
 1. [year2020/day08](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
+1. [year2021/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day02.ts)
 
 ## Evaluate Expression
 
