@@ -26,7 +26,7 @@ Similar to interpreter, but involves carrying out directions creating a path.
 
 Some kind of arithmetic notation preferably implemented with the [shunting-yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm). Similar to the Calculator series of problems on LeetCode.
 
-1. [year2020/day18](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
+1. [year2020/day18](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day18.ts)
 
 ## Flood Fill
 
