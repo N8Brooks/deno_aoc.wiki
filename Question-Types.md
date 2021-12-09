@@ -9,6 +9,7 @@ Involves finding an MD5 hash with certain criteria like mining [bitcoin](https:/
 
 Problems involving a [cartesian product](https://en.wikipedia.org/wiki/Cartesian_product) like the iteration of strings.
 
+1. [year2015/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day11.ts)
 1. [year2017/day04](https://github.com/N8Brooks/deno_aoc/blob/main/year2017/day04.ts)
 
 ## Directional
