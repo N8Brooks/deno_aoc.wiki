@@ -17,6 +17,7 @@ Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_au
 Questions which use combinations, permutations, or some other [combinatorial](https://en.wikipedia.org/wiki/Combinatorics) math.
 
 1. [year2015/day21](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day21.ts)
+1. [year2015/day24](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day24.ts)
 
 ## Directional
 
