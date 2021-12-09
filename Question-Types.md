@@ -5,12 +5,11 @@ Involves finding an MD5 hash with certain criteria like mining [bitcoin](https:/
 1. [year2015/day04](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day04.ts)
 1. [year2016/day05](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day05.ts)
 
-## Cartesian Product
+## Cellular Automata
 
-Problems involving a [cartesian product](https://en.wikipedia.org/wiki/Cartesian_product) like the iteration of strings.
+Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) where a matrix based problem is updated for `n` steps.
 
-1. [year2015/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day11.ts)
-1. [year2017/day04](https://github.com/N8Brooks/deno_aoc/blob/main/year2017/day04.ts)
+1. [year2020/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day11.ts)
 
 ## Directional
 
@@ -22,11 +21,11 @@ Similar to interpreter, but involves carrying out directions creating a path.
 1. [year2020/day12](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day12.ts)
 1. [year2021/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day02.ts)
 
-## Cellular Automata
+## Evaluate Expression
 
-Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) where a matrix based problem is updated for `n` steps.
+Some kind of arithmetic notation preferably implemented with the [shunting-yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm). Similar to the Calculator series of problems on LeetCode.
 
-1. [year2020/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day11.ts)
+1. [year2020/day18](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
 
 ## Flood Fill
 
@@ -41,8 +40,15 @@ Execute steps based on a series of instructions. Similar to an [interpreter](htt
 1. [year2015/day07](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day07.ts)
 1. [year2020/day08](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
 
-## Evaluate Expression
+## String Iteration
 
-Some kind of arithmetic notation preferably implemented with the [shunting-yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm). Similar to the Calculator series of problems on LeetCode.
+Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) with repetition on strings. Could also be classified at [bijective numeration](https://en.wikipedia.org/wiki/Bijective_numeration) of base-n with a specific character set.
 
-1. [year2020/day18](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
+1. [year2015/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day11.ts)
+1. [year2017/day04](https://github.com/N8Brooks/deno_aoc/blob/main/year2017/day04.ts)
+
+## Traveling Salesperson Problem
+
+The shortest path between all nodes colloquially known as [TSP](https://en.wikipedia.org/wiki/Travelling_salesman_problem).
+
+1. [year2015/day03](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day13.ts)
