@@ -12,6 +12,12 @@ Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_au
 1. [year2015/day18](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day18.ts)
 1. [year2020/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day11.ts)
 
+## Combinatorics
+
+Questions which use combinations, permutations, or some other [combinatorial](https://en.wikipedia.org/wiki/Combinatorics) math.
+
+1. [year2015/day21](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day21.ts)
+
 ## Directional
 
 Similar to interpreter, but involves carrying out directions creating a path.
