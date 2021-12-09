@@ -9,6 +9,7 @@ Involves finding an MD5 hash with certain criteria like mining [bitcoin](https:/
 
 Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) where a matrix based problem is updated for `n` steps.
 
+1. [year2015/day18](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day18.ts)
 1. [year2020/day11](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day11.ts)
 
 ## Directional
