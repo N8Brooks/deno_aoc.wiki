@@ -22,9 +22,18 @@ Questions which use combinations, permutations, or some other [combinatorial](ht
 
 Similar to interpreter, but involves carrying out directions creating a path.
 
+### Path
+
 1. [year2015/day03](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day03.ts)
+1. [year2016/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day02.ts)
+
+Directional problems where the locations visited are important.
+
+### Destination
+
+Directional problems where the final location is important
+
 1. [year2016/day01](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day01.ts)
-2. [year2016/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2016/day02.ts)
 1. [year2020/day12](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day12.ts)
 1. [year2021/day02](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day02.ts)
 
