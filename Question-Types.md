@@ -1,3 +1,5 @@
+An attempt to categorize Advent of Code questions.
+
 ## Bitcoin
 
 Involves finding an MD5 hash with certain criteria like mining [bitcoin](https://en.wikipedia.org/wiki/Bitcoin).
