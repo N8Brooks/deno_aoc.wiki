@@ -1,3 +1,5 @@
+A list of TC39 proposals that would make Advent of Code easier in JavaScript and TypeScript.
+
 ## [Proposal Record Tuple](https://github.com/tc39/proposal-record-tuple)
 
 - This would be enormously useful for hashing coordinates.
