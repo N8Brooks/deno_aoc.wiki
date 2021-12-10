@@ -59,6 +59,13 @@ Execute steps based on a series of instructions. Similar to an [interpreter](htt
 1. [year2015/day07](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day07.ts)
 1. [year2020/day08](https://github.com/N8Brooks/deno_aoc/blob/main/year2020/day08.ts)
 
+## Nested and Matching Delimiters
+
+Questions involving opening and closing braces.
+
+1. [year2015/day01](https://github.com/N8Brooks/deno_aoc/blob/main/year2015/day01.ts)
+1. [year2021/day10](https://github.com/N8Brooks/deno_aoc/blob/main/year2021/day10.ts)
+
 ## String Iteration
 
 Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) with repetition on strings. Could also be classified at [bijective numeration](https://en.wikipedia.org/wiki/Bijective_numeration) of base-n with a specific character set.
