@@ -1,4 +1,4 @@
-Welcome to the *deno_aoc* wiki!
+Welcome to the ***deno_aoc*** wiki!
 
 ## [Question Types](https://github.com/N8Brooks/deno_aoc/wiki/Question-Types)
 
