@@ -75,6 +75,28 @@ Involves modular math.
 1. [year_2015/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_25.ts)
 1. [year_2020/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_25.ts)
 
+## Path Search
+
+Finding the shortest route between two points. [See pathfinding](https://en.wikipedia.org/wiki/Pathfinding).
+
+1. [year_2021/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_15.ts)
+
+## Sequence
+
+An enumerated collection of objects. See [sequence](https://en.wikipedia.org/wiki/Sequence).
+
+### Integer
+
+Numeric [integer sequence](https://en.wikipedia.org/wiki/Integer_sequence).
+
+[year_2015/day_10](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_10.ts)
+
+### String
+
+Sequences on [strings](https://en.wikipedia.org/wiki/String_(computer_science)).
+
+[year_2021/day_14](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_14.ts)
+
 ## String Iteration
 
 Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) with repetition on strings. Could also be classified at [bijective numeration](https://en.wikipedia.org/wiki/Bijective_numeration) of base-n with a specific character set.
