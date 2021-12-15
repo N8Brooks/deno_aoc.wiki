@@ -29,10 +29,10 @@ Similar to interpreter, but involves carrying out directions creating a path.
 
 ### Path
 
+Directional problems where the locations visited are important.
+
 1. [year_2015/day_03](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_03.ts)
 1. [year_2016/day_02](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_02.ts)
-
-Directional problems where the locations visited are important.
 
 ### Destination
 
