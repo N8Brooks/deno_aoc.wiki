@@ -104,6 +104,7 @@ Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) wi
 
 1. [year_2015/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_11.ts)
 1. [year_2017/day_04](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_04.ts)
+1. [year_2019/day_04](https://github.com/N8Brooks/deno_aoc/blob/main/year_2019/day_04.ts)
 
 ## Traveling Salesperson Problem
 
