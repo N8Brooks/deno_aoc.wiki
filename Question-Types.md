@@ -47,6 +47,7 @@ Directional problems where the final location is important
 Some kind of arithmetic notation preferably implemented with the [shunting-yard algorithm](https://en.wikipedia.org/wiki/Shunting-yard_algorithm). Similar to the Calculator series of problems on LeetCode.
 
 1. [year_2020/day_18](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_18.ts)
+2. [year_2021/day_16](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_16.ts)
 
 ## Flood Fill
 
