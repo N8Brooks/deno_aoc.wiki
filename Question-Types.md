@@ -15,6 +15,7 @@ Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_au
 1. [year_2020/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_11.ts)
 1. [year_2020/day_17](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_17.ts)
 1. [year_2020/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_24.ts)
+1. [year_2021/day_20](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_20.ts)
 
 ## Combinatorics
 
