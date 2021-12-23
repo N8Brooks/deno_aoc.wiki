@@ -77,10 +77,17 @@ Involves modular math.
 1. [year_2015/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_25.ts)
 1. [year_2020/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_25.ts)
 
-## Path Search
+## Shortest Path Problem
 
-Finding the shortest route between two points. [See pathfinding](https://en.wikipedia.org/wiki/Pathfinding).
+Finding the shortest route between two points. See [shortest path](https://en.wikipedia.org/wiki/Shortest_path_problem).
 
+## Directed Weighted
+1. [year_2015/day_22](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_22.ts)
+
+### Undirected Unweighted
+1. [year_2016/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_11.ts)
+
+## Undirected Weighted
 1. [year_2021/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_15.ts)
 
 ## Sequence
