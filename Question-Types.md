@@ -81,13 +81,13 @@ Involves modular math.
 
 Finding the shortest route between two points. See [shortest path](https://en.wikipedia.org/wiki/Shortest_path_problem).
 
-## Directed Weighted
+### Directed Weighted
 1. [year_2015/day_22](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_22.ts)
 
 ### Undirected Unweighted
 1. [year_2016/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_11.ts)
 
-## Undirected Weighted
+### Undirected Weighted
 1. [year_2021/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_15.ts)
 
 ## Sequence
