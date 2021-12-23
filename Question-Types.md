@@ -28,10 +28,10 @@ Questions which use combinations, permutations, or some other [combinatorial](ht
 
 Similar to interpreter, but involves carrying out directions creating a path.
 
+## Image Recognition
+
 1. [year_2016/day_08](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_08.ts)
 1. [year_2021/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_13.ts)
-
-## Image Recognition
 
 Involves recognizing shapes on an output string. Usually the output string was generated after a series of steps.
 
