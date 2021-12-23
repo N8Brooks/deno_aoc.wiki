@@ -24,16 +24,16 @@ Questions which use combinations, permutations, or some other [combinatorial](ht
 1. [year_2015/day_21](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_21.ts)
 1. [year_2015/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_24.ts)
 
-## Directional
-
-Similar to interpreter, but involves carrying out directions creating a path.
-
 ## Image Recognition
+
+Involves recognizing shapes on an output string. Usually the output string was generated after a series of steps.
 
 1. [year_2016/day_08](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_08.ts)
 1. [year_2021/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_13.ts)
 
-Involves recognizing shapes on an output string. Usually the output string was generated after a series of steps.
+## Directional
+
+Similar to interpreter, but involves carrying out directions creating a path.
 
 ### Path
 
