@@ -1,11 +1,12 @@
 An attempt to categorize Advent of Code questions.
 
-## Bitcoin
+## Hashing
 
 Involves finding an MD5 hash with certain criteria like mining [bitcoin](https://en.wikipedia.org/wiki/Bitcoin).
 
 1. [year_2015/day_04](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_04.ts)
 1. [year_2016/day_05](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_05.ts)
+1. [year_2016/day_14](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_14.ts)
 
 ## Cellular Automata
 
@@ -16,6 +17,13 @@ Questions based on [cellular automata](https://en.wikipedia.org/wiki/Cellular_au
 1. [year_2020/day_17](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_17.ts)
 1. [year_2020/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_24.ts)
 1. [year_2021/day_20](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_20.ts)
+
+## Chinese Remainder Theorem
+
+Questions that require finding a number that has specific remainders for certain bases.
+
+1. [year_2016/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_15.ts)
+1. [year_2020/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_13.ts)
 
 ## Combinatorics
 
