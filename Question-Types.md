@@ -123,6 +123,13 @@ Sequences on [strings](https://en.wikipedia.org/wiki/String_(computer_science)).
 
 [year_2021/day_14](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_14.ts)
 
+## Reverse Engineering
+
+Requires use of deductive reasoning to accomplish a task. See [reverse engineering](https://en.wikipedia.org/wiki/Reverse_engineering).
+
+1. [year_2016/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_25.ts)
+1. [year_2021/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_24.ts)
+
 ## String Iteration
 
 Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) with repetition on strings. Could also be classified at [bijective numeration](https://en.wikipedia.org/wiki/Bijective_numeration) of base-n with a specific character set.
