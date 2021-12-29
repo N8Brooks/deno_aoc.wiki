@@ -102,6 +102,7 @@ Finding the shortest route between two points. See [shortest path](https://en.wi
 
 ### Undirected Unweighted
 1. [year_2016/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_11.ts)
+1. [year_2016/day_22](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_22.ts)
 
 ### Undirected Weighted
 1. [year_2021/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_15.ts)
