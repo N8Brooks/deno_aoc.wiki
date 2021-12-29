@@ -143,3 +143,4 @@ Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) wi
 The shortest path between all nodes colloquially known as [TSP](https://en.wikipedia.org/wiki/Travelling_salesman_problem).
 
 1. [year_2015/day_03](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_13.ts)
+1. [year_2016/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_24.ts)
