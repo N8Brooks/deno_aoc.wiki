@@ -19,3 +19,7 @@ Concise, succinct solutions are preferable.
 ## No Assumptions
 
 Although this isn't followed very well across the project, the solutions should make as few assumptions about the input as possible.
+
+## Dependencies
+
+Avoid external dependencies unless sufficiently complicated. This is somewhat of a balancing game.
