@@ -151,3 +151,9 @@ The shortest path between all nodes colloquially known as [TSP](https://en.wikip
 
 1. [year_2015/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_13.ts)
 1. [year_2016/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_24.ts)
+
+## Union Find
+
+Solution includes use of a [disjoin set](https://en.wikipedia.org/wiki/Disjoint-set_data_structure) data structure.
+
+1. [year_2017/day_12](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_12.ts)
