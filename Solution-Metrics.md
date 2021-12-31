@@ -1,0 +1,17 @@
+Although subjective, the solutions of the deno_aoc project should be as high quality as reasonably possible. How that is measured is determined by the following metrics in order. How successful each solution is at maximizing this varies from problem-to-problem.
+
+## Big O Time
+
+Optimal solutions are always preferred.
+
+## Readability
+
+Problems should generally be readable and follow the same style. This is met with varying degrees of success across the project. Readability also depends on the complexity of the problem.
+
+## Overhead
+
+Non-Big-O computational complexity.
+
+## Brevity
+
+Concise, succinct solutions are preferable.
