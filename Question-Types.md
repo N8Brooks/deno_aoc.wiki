@@ -83,6 +83,7 @@ Execute steps based on a series of instructions. Similar to an [interpreter](htt
 Questions involving opening and closing braces.
 
 1. [year_2015/day_01](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_01.ts)
+1. [year_2017/day_09](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_09.ts)
 1. [year_2021/day_10](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_10.ts)
 
 ## Number Theory
