@@ -50,12 +50,17 @@ Directional problems where the locations visited are important.
 1. [year_2015/day_03](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_03.ts)
 1. [year_2016/day_02](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_02.ts)
 
+### Position
+
+Directional problems where a certain position is important.
+
+1. [year_2017/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_11.ts)
+
 ### Destination
 
-Directional problems where the final location is important
+Directional problems where the final destination is important.
 
 1. [year_2016/day_01](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_01.ts)
-1. [year_2017/day_11](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_11.ts)
 1. [year_2020/day_12](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_12.ts)
 1. [year_2021/day_02](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_02.ts)
 
