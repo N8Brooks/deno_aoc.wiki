@@ -1,4 +1,4 @@
-A list of TC39 proposals that would make Advent of Code easier in JavaScript and TypeScript.
+A list of TC39 proposals that would make Advent of Code easier in both JavaScript and TypeScript.
 
 ## [Proposal Record Tuple](https://github.com/tc39/proposal-record-tuple)
 
