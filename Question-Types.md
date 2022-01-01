@@ -75,6 +75,7 @@ Some kind of arithmetic notation preferably implemented with the [shunting-yard 
 
 Based on a connected area like a [flood fill](https://en.wikipedia.org/wiki/Flood_fill) style problem.
 
+1. [year_2017/day_14](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_14.ts)
 1. [year_2021/day_09](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_09.ts)
 
 ## Interpreter
@@ -97,6 +98,7 @@ Questions involving opening and closing braces.
 Involves modular math.
 
 1. [year_2015/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_25.ts)
+1. [year_2017/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_13.ts)
 1. [year_2020/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_25.ts)
 
 ## Shortest Path Problem
