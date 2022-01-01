@@ -101,6 +101,12 @@ Involves modular math.
 1. [year_2017/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_13.ts)
 1. [year_2020/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_25.ts)
 
+## Pseudorandom
+
+Questions similar to [pseudorandom number generation](https://en.wikipedia.org/wiki/Pseudorandom_number_generator).
+
+1. [year_2017/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_15.ts)
+
 ## Shortest Path Problem
 
 Finding the shortest route between two points. See [shortest path](https://en.wikipedia.org/wiki/Shortest_path_problem).
