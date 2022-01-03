@@ -83,6 +83,7 @@ Based on a connected area like a [flood fill](https://en.wikipedia.org/wiki/Floo
 Execute steps based on a series of instructions. Similar to an [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)).
 
 1. [year_2015/day_07](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_07.ts)
+1. [year_2017/day_18](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_18.ts)
 1. [year_2020/day_08](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_08.ts)
 
 ## Nested and Matching Delimiters
