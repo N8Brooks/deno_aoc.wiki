@@ -25,12 +25,19 @@ Questions that require finding a number that has specific remainders for certain
 1. [year_2016/day_15](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_15.ts)
 1. [year_2020/day_13](https://github.com/N8Brooks/deno_aoc/blob/main/year_2020/day_13.ts)
 
+## Convex Hull
+
+Problems involving the perimeter of a polygon made out of points.
+
+1. [year_2018/day_06](https://github.com/N8Brooks/deno_aoc/blob/main/year_2018/day_06.ts)
+
 ## Combinatorics
 
 Questions which use combinations, permutations, or some other [combinatorial](https://en.wikipedia.org/wiki/Combinatorics) math.
 
 1. [year_2015/day_21](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_21.ts)
 1. [year_2015/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2015/day_24.ts)
+1. [year_2017/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_24.ts)
 
 ## Image Recognition
 
@@ -145,6 +152,7 @@ Sequences on [strings](https://en.wikipedia.org/wiki/String_(computer_science)).
 Requires use of deductive reasoning to accomplish a task. See [reverse engineering](https://en.wikipedia.org/wiki/Reverse_engineering).
 
 1. [year_2016/day_25](https://github.com/N8Brooks/deno_aoc/blob/main/year_2016/day_25.ts)
+1. [year_2017/day_23](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_23.ts)
 1. [year_2021/day_24](https://github.com/N8Brooks/deno_aoc/blob/main/year_2021/day_24.ts)
 
 ## String Iteration
