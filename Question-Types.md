@@ -163,6 +163,12 @@ Problems involving a [permutation](https://en.wikipedia.org/wiki/Permutation) wi
 1. [year_2017/day_04](https://github.com/N8Brooks/deno_aoc/blob/main/year_2017/day_04.ts)
 1. [year_2019/day_04](https://github.com/N8Brooks/deno_aoc/blob/main/year_2019/day_04.ts)
 
+## Topological Sorting
+
+Questions about [topological sorting](https://en.wikipedia.org/wiki/Topological_sorting).
+
+1. [year_2018/day_07](https://github.com/N8Brooks/deno_aoc/blob/main/year_2018/day_07.ts)
+
 ## Traveling Salesperson Problem
 
 The shortest path between all nodes colloquially known as [TSP](https://en.wikipedia.org/wiki/Travelling_salesman_problem).
